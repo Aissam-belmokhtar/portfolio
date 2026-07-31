@@ -3,6 +3,7 @@
 import { motion } from "framer-motion";
 import SectionLabel from "@/app/components/SectionLabel";
 import Terminal from "@/app/components/Terminal";
+import ProfileImage from "@/app/components/ProfileImage";
 
 export default function AboutSection() {
   return (
@@ -44,7 +45,16 @@ export default function AboutSection() {
             I speak fluent AI—turning complex prompts into powerful features.
           </motion.p>
         </div>
-        <Terminal />
+
+        {/* Right side: Profile Image + Terminal stacked */}
+        <div className="flex flex-col items-center gap-8">
+          <ProfileImage
+            src="/images/profileimage.jpg"
+            alt="Your Name"
+            size="xl"
+          />
+          <Terminal />
+        </div>
       </div>
     </section>
   );

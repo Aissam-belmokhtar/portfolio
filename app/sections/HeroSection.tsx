@@ -3,6 +3,7 @@
 import { motion } from "framer-motion";
 import NeuralCanvas from "@/app/components/NeuralCanvas";
 import ScrollIndicator from "@/app/components/ScrollIndicator";
+import ProfileImage from "@/app/components/ProfileImage";
 
 export default function HeroSection() {
   const handleNavClick = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
@@ -18,6 +19,16 @@ export default function HeroSection() {
       <NeuralCanvas />
 
       <div className="relative z-10 max-w-4xl mx-auto">
+        {/* Profile Image */}
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6, delay: 0.2 }}
+          className="flex justify-center mb-8"
+        >
+          
+        </motion.div>
+
         <motion.div
           initial={{ opacity: 0, scale: 0.9 }}
           animate={{ opacity: 1, scale: 1 }}
